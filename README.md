@@ -1,8 +1,7 @@
 # Sistema Estudantes
 
-## É um sistema com algumas endpoints, 
-## contendo informações sobre o sistema, 5 cursos, 3 alunos, 
-## e uma parte criativa, sendo póssivel ver a situação da matrícula (Ativa/Trancada)
+É um sistema com algumas endpoints,contendo informações sobre o sistema, 5 cursos, 3 alunos, e uma parte criativa, sendo póssivel ver a situação da matrícula (Ativa/Trancada).
+
 
 ## Com o que foi construído: 
 Foi construído utilizando Java 25 e Spring Boot, com gerenciamento de dependências via Maven. Os testes dos endpoints foram realizados com o Postman.
